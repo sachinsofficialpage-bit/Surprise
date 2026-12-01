@@ -1,0 +1,43 @@
+.memories-section {
+  width: 100%;
+  max-width: 1050px;
+  text-align: center;
+  padding: 45px 20px;
+  color: #ffe8c9;
+}
+
+.memory-label {
+  letter-spacing: 4px;
+  font-size: 11px;
+  color: #e8bd82;
+}
+
+.memories-section h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 40px;
+  margin: 20px 0;
+  color: #ffe1b4;
+}
+
+.memories-section > p {
+  line-height: 1.8;
+  color: #e6c8d8;
+}
+
+.memory-placeholder {
+  max-width: 450px;
+  margin: 35px auto;
+  padding: 40px 20px;
+  border: 1px dashed #d7ae86;
+  border-radius: 20px;
+  background: rgba(255,255,255,0.08);
+}
+
+.memory-placeholder h3 {
+  margin: 15px 0;
+}
+
+.memory-placeholder p {
+  font-size: 13px;
+  color: #e6c8d8;
+}
